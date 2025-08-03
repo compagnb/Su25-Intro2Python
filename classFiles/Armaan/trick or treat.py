@@ -1,0 +1,27 @@
+bag = []
+a1 = input("Trick or treat!")
+bag.append(a1)
+a2 = input("Trick or treat!")
+bag.append(a2)
+a3 = input("Trick or treat!")
+bag.append(a3)
+a4 = input("Trick or treat")
+bag.append(a4)
+a5 = input("GIMMIE ALLS THE CANDIEZ YOUS HAVES")
+bag.append(a5)
+a6 = input("Trick or treat!")
+bag.append(a6)
+a7 = input("Trick or treat!")
+bag.append(a7)
+a8 = input("Trick or treat!")
+bag.append(a8)
+a9 = input("Trick or treat")
+bag.append(a9)
+a10 = input("Trick or treat!")
+bag.append(a10)
+a11 = input("Trick or treat!")
+bag.append(a11)
+print (bag)
+
+
+

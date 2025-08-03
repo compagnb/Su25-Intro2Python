@@ -1,0 +1,6 @@
+- !<SegmentationTexture/bb8cec2d-8afe-4798-bb25-5cbe517ff8f3>
+  PackagePath: ""
+  SegmentationType: PortraitSegmentation
+  InvertMask: false
+  Feathering: 0.500000
+  RefineEdge: true
