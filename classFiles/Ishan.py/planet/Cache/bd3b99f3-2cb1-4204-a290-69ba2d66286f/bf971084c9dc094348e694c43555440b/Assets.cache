@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    dfb04772-1beb-4782-beaa-1a46229c4fba: bd3b99f3-2cb1-4204-a290-69ba2d66286f/bf971084c9dc094348e694c43555440b/Data/planet_earth_2.jpg
+  Assets:
+    - !<FileTexture/dfb04772-1beb-4782-beaa-1a46229c4fba>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1920
+        Height: 1080
+  SourceHash: bf971084c9dc094348e694c43555440b
+  FileHash: 30acd04c682744588bdb63ec160ac800
+  NativePackageItems:
+    []

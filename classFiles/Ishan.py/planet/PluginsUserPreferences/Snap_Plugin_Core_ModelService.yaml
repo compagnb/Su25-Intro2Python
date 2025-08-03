@@ -1,0 +1,5 @@
+ExternalSources:
+  type: "std::map<class Es::Uuid,class Es::Path,struct std::less<class Es::Uuid>,class std::allocator<struct std::pair<class Es::Uuid const ,class Es::Path> > >"
+  value:
+    - bd3b99f3-2cb1-4204-a290-69ba2d66286f: "C:/Users/ucce005/Downloads/planet_earth_2.jpg"
+  options: 4

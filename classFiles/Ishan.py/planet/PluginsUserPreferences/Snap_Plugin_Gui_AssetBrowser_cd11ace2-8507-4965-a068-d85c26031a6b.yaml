@@ -1,0 +1,15 @@
+CollapsedEntities:
+  type: stringset
+  value:
+    size: 9
+    values:
+      - Background Image.lsc
+      - Background Image.lsc/.hidden
+      - Background Image.lsc/.hidden/Background Image Material.ss_graph
+      - Background Image.lsc/Background Image
+      - Background Image.lsc/Background Image Material.mat
+      - Background Image.lsc/Background Image/Background Image.js
+      - Background Image.lsc/Image.png
+      - Background Image.lsc/Portrait Background Segmentation.segmentationTexture
+      - planet_earth_2.jpg
+  options: 4
